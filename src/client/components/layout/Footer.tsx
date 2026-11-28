@@ -1,4 +1,5 @@
-import { ArrowUpRight, Radio } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 const publicLinks = [
@@ -19,16 +20,25 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-[minmax(0,1.4fr)_repeat(2,minmax(0,1fr))]">
           <div>
             <Link
-              className="inline-flex items-center gap-2.5 text-xl font-black tracking-tight text-slate-900 dark:text-white"
+              aria-label="CivicPulse home"
+              className="inline-flex shrink-0 items-center gap-2 text-lg font-bold tracking-tight text-signal-navy dark:text-signal-cream"
               href="/"
             >
-              <span className="flex h-8 w-8 items-center justify-center rounded-xl border border-sky-500/30 bg-sky-500/10 text-sky-600 dark:border-sky-400/30 dark:bg-sky-400/10 dark:text-sky-400">
-                <Radio aria-hidden="true" className="h-4 w-4" />
-              </span>
-              <span>
-                Civic
-                <span className="font-serif italic font-semibold text-sky-600 dark:text-sky-400">
-                  Pulse
+              <Image
+                alt=""
+                aria-hidden="true"
+                className="h-11 w-11 object-contain"
+                height={44}
+                src="/images/Logo.png"
+                width={44}
+              />
+              <span className="flex flex-col leading-none">
+                <span className="text-lg font-black tracking-tight">
+                  <span className="text-signal-navy dark:text-signal-cream">Civic</span>
+                  <span className="text-[#0BA0CB]">Pulse</span>
+                </span>
+                <span className="mt-1 text-[9px] font-semibold uppercase tracking-[0.18em] text-slate-500 dark:text-slate-400">
+                  Smart City Platform
                 </span>
               </span>
             </Link>
