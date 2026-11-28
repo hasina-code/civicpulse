@@ -105,7 +105,7 @@ export function SessionControls({
   const reportIssueLink = (
     <Link
       className={reportIssueClassName}
-      href={session?.user ? "/citizen/report" : PUBLIC_ROUTES.LOGIN}
+      href={session?.user ? "/citizen/issues/new" : PUBLIC_ROUTES.LOGIN}
       onClick={onNavigate}
     >
       Report Issue
