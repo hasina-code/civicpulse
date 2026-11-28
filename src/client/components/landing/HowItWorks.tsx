@@ -228,7 +228,7 @@ export function HowItWorks() {
 
           <Link
             className="inline-flex shrink-0 items-center gap-2 rounded-full bg-sky-500 px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg shadow-sky-500/20 transition hover:bg-sky-400 dark:bg-sky-400 dark:hover:bg-sky-300"
-            href="/report"
+            href="/citizen/issues/new"
           >
             Submit a Report
             <ArrowUpRight aria-hidden="true" className="h-4 w-4" />
