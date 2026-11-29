@@ -162,7 +162,7 @@ export function RegisterForm() {
           autoComplete="name"
           className={inputClassName}
           id="register-name"
-          placeholder="e.g. Jane Citizen"
+          placeholder="e.g. hasina Citizen"
           type="text"
         />
         {errors.name ? (

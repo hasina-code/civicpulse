@@ -158,7 +158,7 @@ export function LoginForm() {
             className={inputClassName}
             id="email"
             inputMode="email"
-            placeholder="e.g. tayabunnesa@gmail.com"
+            placeholder="e.g. hasina@gmail.com"
             type="email"
           />
           {errors.email ? (
