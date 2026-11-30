@@ -19,9 +19,9 @@ import { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
 import { apiClient } from "../../../../client/lib/api-client";
 
-/* ------------------------------------------------------------------ */
-/* Types                                                               */
-/* ------------------------------------------------------------------ */
+
+/* Types */
+
 
 type ReviewTask = {
   id: string;
@@ -51,9 +51,9 @@ type ReviewDecision = "APPROVE" | "RETURN";
 const PAGE_SIZE = 10;
 const MAX_NOTE_LENGTH = 500;
 
-/* ------------------------------------------------------------------ */
-/* Helpers                                                             */
-/* ------------------------------------------------------------------ */
+
+/* Helpers */
+
 
 function formatDate(value: string) {
   return new Intl.DateTimeFormat("en-US", {
