@@ -19,9 +19,9 @@ import { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
 import { apiClient } from "../../../../client/lib/api-client";
 
-/* ------------------------------------------------------------------ */
-/* Types                                                               */
-/* ------------------------------------------------------------------ */
+
+/* Types */
+
 
 type CrewMember = {
   id: string;
@@ -48,9 +48,9 @@ type CrewResult = {
 type SortOption = "workload:asc" | "workload:desc" | "name:asc";
 type LoadLevel = "inactive" | "available" | "busy" | "overloaded";
 
-/* ------------------------------------------------------------------ */
-/* Constants & helpers                                                 */
-/* ------------------------------------------------------------------ */
+
+/* Constants & helpers  */
+
 
 const PAGE_SIZE = 12;
 
