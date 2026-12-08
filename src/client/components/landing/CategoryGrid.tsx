@@ -118,7 +118,7 @@ export function CategoryGrid() {
                 href={`/report?category=${category}`}
                 key={category}
               >
-                {/* ওপরের ইমেজ অংশ */}
+               
                 <div className="relative h-48 w-full overflow-hidden bg-slate-800">
                   <Image
                     alt={ISSUE_CATEGORY_LABELS[category]}
