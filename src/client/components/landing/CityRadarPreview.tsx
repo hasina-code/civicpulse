@@ -97,7 +97,7 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
       />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        {/* সেকশন হেডার */}
+     
         <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
           <div className="max-w-xl">
             <div className="inline-flex items-center gap-2 rounded-full border border-sky-500/25 bg-sky-500/10 px-3 py-1 dark:border-sky-400/30 dark:bg-sky-400/10">
@@ -126,7 +126,6 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
             </p>
           </div>
 
-          {/* স্ট্যাটাস ফিল্টার বাটনসমূহ */}
           <div
             aria-label="Filter radar reports by status"
             className="flex flex-wrap items-center gap-1.5"
@@ -179,9 +178,9 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
           </div>
         </div>
 
-        {/* মেইন রাডার গ্রিড */}
+   
         <div className="mt-8 grid gap-6 lg:grid-cols-12">
-          {/* বাম পাশ: কমপ্যাক্ট রাডার ক্যানভাস */}
+         
           <div className="relative flex min-h-[20rem] flex-col justify-between overflow-hidden rounded-3xl border border-slate-200 bg-slate-950 p-5 shadow-lg dark:border-white/10 lg:col-span-7 sm:min-h-[22.5rem]">
             <div
               aria-hidden="true"
@@ -228,7 +227,6 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
               />
             </svg>
 
-            {/* টপ স্ট্যাটাস বার */}
             <div className="relative z-10 flex items-center justify-between gap-2">
               <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-slate-900/80 px-3 py-1 text-[11px] font-medium text-slate-200 backdrop-blur-md">
                 <span className="h-2 w-2 rounded-full bg-emerald-400" />
@@ -241,7 +239,6 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
               </div>
             </div>
 
-            {/* রাডার পিনসমূহ */}
             <div className="relative my-2 flex-1">
               {visiblePins.map((pin) => {
                 const isSelected = pin.id === activePin.id;
@@ -281,7 +278,6 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
               })}
             </div>
 
-            {/* বটম লেজেন্ড */}
             <div className="relative z-10 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 pt-3 text-[11px] text-slate-300">
               <div className="flex items-center gap-3.5">
                 <span className="inline-flex items-center gap-1.5">
@@ -303,7 +299,6 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
             </div>
           </div>
 
-          {/* ডান পাশ: ডিটেইল কার্ড এবং কমপ্যাক্ট ফিড */}
           <div className="flex flex-col justify-between gap-4 lg:col-span-5">
             {activePin ? (
             <div className="rounded-3xl border border-slate-200 bg-slate-50/80 p-5 shadow-sm dark:border-white/10 dark:bg-slate-900/70 dark:backdrop-blur-md">
@@ -364,7 +359,7 @@ export function CityRadarPreview({ radarPins }: { radarPins: RadarPin[] }) {
               </div>
             )}
 
-            {/* কমপ্যাক্ট সাম্প্রতিক ফিড */}
+          
             <div className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm dark:border-white/10 dark:bg-slate-900/50">
               <div className="mb-2 flex items-center justify-between px-1">
                 <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.15em] text-slate-500 dark:text-slate-400">
