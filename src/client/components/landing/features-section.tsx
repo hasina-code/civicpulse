@@ -232,7 +232,7 @@ export function FeaturesSection() {
       className="relative isolate scroll-mt-20 overflow-hidden bg-slate-50 py-24 dark:bg-signal-night sm:py-28"
       id="features"
     >
-      {/* সূক্ষ্ম ব্যাকগ্রাউন্ড গ্রিড ও অ্যাম্বিয়েন্ট গ্লো */}
+  
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:24px_24px] opacity-35 dark:bg-[radial-gradient(#1e293b_1px,transparent_1px)] dark:opacity-40"
@@ -275,7 +275,6 @@ export function FeaturesSection() {
           </p>
         </div>
 
-        {/* ফিচার কার্ড গ্রিড */}
         <ul className="mt-14 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {features.map(
             ({ number, title, description, tag, icon: Icon, preview }) => (
@@ -283,14 +282,14 @@ export function FeaturesSection() {
                 className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-slate-200/90 bg-white p-7 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-sky-400/60 hover:shadow-2xl hover:shadow-sky-500/10 motion-reduce:transform-none dark:border-white/10 dark:bg-slate-900/70 dark:backdrop-blur-md dark:hover:border-sky-400/40"
                 key={title}
               >
-                {/* হোভারে সূক্ষ্ম কর্নার গ্লো */}
+       
                 <div
                   aria-hidden="true"
                   className="pointer-events-none absolute -right-12 -top-12 h-32 w-32 rounded-full bg-sky-400/20 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
                 />
 
                 <div>
-                  {/* ওপরের বার: আইকন বক্স ও ক্যাটাগরি ট্যাগ */}
+               
                   <div className="flex items-center justify-between gap-3">
                     <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-sky-400/25 bg-sky-500/10 text-sky-600 transition-all duration-300 group-hover:bg-sky-400 group-hover:text-slate-950 dark:bg-sky-400/10 dark:text-sky-400 dark:group-hover:text-slate-950">
                       <Icon aria-hidden="true" className="h-5 w-5" />
@@ -301,7 +300,6 @@ export function FeaturesSection() {
                     </span>
                   </div>
 
-                  {/* শিরোনাম ও বিবরণ */}
                   <h3 className="mt-6 text-xl font-bold tracking-tight text-slate-900 transition-colors group-hover:text-sky-600 dark:text-white dark:group-hover:text-sky-300">
                     {title}
                   </h3>
@@ -310,7 +308,7 @@ export function FeaturesSection() {
                     {description}
                   </p>
 
-                  {/* প্রতিটি কার্ডের মিনি UI প্রিভিউ */}
+                 
                   {preview === "reporting" && <MiniReportingPreview />}
                   {preview === "map" && <MiniMapPreview />}
                   {preview === "teams" && <MiniTeamsPreview />}
@@ -319,7 +317,6 @@ export function FeaturesSection() {
                   {preview === "security" && <MiniSecurityPreview />}
                 </div>
 
-                {/* কার্ড ফুটার */}
                 <div className="mt-6 flex items-center justify-between border-t border-slate-100 pt-4 dark:border-white/10">
                   <span className="font-mono text-xs font-semibold tracking-widest text-slate-400 dark:text-slate-500">
                     FEATURE {number}
