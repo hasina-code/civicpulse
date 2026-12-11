@@ -33,7 +33,7 @@ const frequentlyAskedQuestions = [
 export function CallToAction() {
   return (
     <>
-      {/* FAQs সেকশন */}
+     
       <section
         aria-labelledby="faqs-title"
         className="scroll-mt-20 border-t border-slate-200 bg-slate-50 py-20 dark:border-white/10 dark:bg-signal-night sm:py-28"
@@ -41,7 +41,7 @@ export function CallToAction() {
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <div className="grid gap-12 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)] lg:items-start">
-            {/* বাম কলাম: স্টিকি ইন্ট্রো */}
+            
             <div className="lg:sticky lg:top-28">
               <div className="inline-flex items-center gap-2 rounded-full border border-sky-500/25 bg-sky-500/10 px-3.5 py-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.16em] text-sky-700 dark:border-sky-400/25 dark:bg-sky-400/10 dark:text-sky-300">
                 <MessageCircleQuestion aria-hidden="true" className="h-3.5 w-3.5" />
@@ -76,7 +76,7 @@ export function CallToAction() {
               </div>
             </div>
 
-            {/* ডান কলাম: ক্লিন অ্যাকর্ডিয়ন কার্ড */}
+           
             <div className="space-y-3.5">
               {frequentlyAskedQuestions.map(({ question, answer }, index) => (
                 <details
@@ -114,7 +114,7 @@ export function CallToAction() {
         </div>
       </section>
 
-      {/* Contact / CTA সেকশন — ক্লিন সলিড কার্ড */}
+     
       <section
         aria-labelledby="contact-title"
         className="scroll-mt-20 bg-slate-50 pb-20 pt-4 dark:bg-signal-night sm:pb-28"
