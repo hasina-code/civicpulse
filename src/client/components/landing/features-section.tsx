@@ -247,7 +247,7 @@ export function FeaturesSection() {
       />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        {/* সেকশন হেডার */}
+       
         <div className="mx-auto max-w-3xl text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-sky-500/25 bg-sky-500/10 px-4 py-1.5 backdrop-blur-sm dark:border-sky-400/30 dark:bg-sky-400/10">
             <Sparkles
