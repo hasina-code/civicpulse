@@ -82,7 +82,7 @@ export function HowItWorks() {
       className="relative isolate scroll-mt-20 overflow-hidden bg-slate-50 py-24 dark:bg-signal-night sm:py-32"
       id="workflow"
     >
-      {/* ব্যাকগ্রাউন্ড অ্যাম্বিয়েন্ট গ্লো ও সূক্ষ্ম গ্রিড প্যাটার্ন */}
+     
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:24px_24px] opacity-35 dark:bg-[radial-gradient(#1e293b_1px,transparent_1px)] dark:opacity-40"
@@ -97,7 +97,7 @@ export function HowItWorks() {
       />
 
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
-        {/* সেকশন হেডার */}
+      
         <div className="mx-auto max-w-3xl text-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-sky-500/25 bg-sky-500/10 px-4 py-1.5 backdrop-blur-sm dark:border-sky-400/30 dark:bg-sky-400/10">
             <Sparkles
@@ -126,7 +126,7 @@ export function HowItWorks() {
           </p>
         </div>
 
-        {/* ৬টি ফুল-ইমেজ কার্ড গ্রিড */}
+      
         <ol className="mt-16 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
           {steps.map((step, index) => {
             const Icon = step.icon;
@@ -137,7 +137,7 @@ export function HowItWorks() {
                 className="group relative min-h-[26rem] overflow-hidden rounded-3xl border border-slate-200/80 bg-slate-900 shadow-sm transition-all duration-500 hover:-translate-y-1.5 hover:border-sky-400/60 hover:shadow-2xl hover:shadow-sky-500/15 dark:border-white/10 dark:hover:border-sky-400/40"
                 key={step.number}
               >
-                {/* পুরো কার্ডজুড়ে ইমেজ */}
+             
                 <Image
                   alt={step.title}
                   className="object-cover transition-transform duration-700 ease-out group-hover:scale-105"
@@ -146,15 +146,15 @@ export function HowItWorks() {
                   src={step.image}
                 />
 
-                {/* টেক্সট স্পষ্ট রাখার জন্য ডার্ক গ্রেডিয়েন্ট ওভারলে */}
+         
                 <div
                   aria-hidden="true"
                   className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/65 to-slate-950/25 transition-opacity duration-300 group-hover:via-slate-950/75"
                 />
 
-                {/* কার্ডের ভেতরের লেআউট */}
+              
                 <div className="relative z-10 flex h-full flex-col justify-between p-6">
-                  {/* উপরের অংশ: স্টেপ নম্বর ও ফেজ ব্যাজ */}
+               
                   <div className="flex items-center justify-between gap-2">
                     <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/25 bg-slate-950/65 font-mono text-sm font-bold text-white shadow-lg backdrop-blur-md transition-colors group-hover:border-sky-400/70 group-hover:text-sky-300">
                       {step.number}
@@ -171,7 +171,6 @@ export function HowItWorks() {
                     </span>
                   </div>
 
-                  {/* নিচের অংশ: আইকন ট্যাগ, শিরোনাম ও বিবরণ */}
                   <div className="mt-16">
                     <div className="mb-3 flex items-center gap-2.5">
                       <span
@@ -208,7 +207,7 @@ export function HowItWorks() {
           })}
         </ol>
 
-        {/* নিচের অ্যাকশন ব্যানার */}
+    
         <div className="mt-16 flex flex-col items-center justify-between gap-6 rounded-3xl border border-sky-500/20 bg-gradient-to-r from-sky-500/10 via-white to-amber-500/10 p-7 shadow-sm dark:border-white/10 dark:from-sky-500/10 dark:via-slate-900/90 dark:to-amber-500/10 sm:flex-row sm:px-9">
           <div className="flex flex-col items-center gap-4 text-center sm:flex-row sm:text-left">
             <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl border border-sky-400/30 bg-sky-400/15 text-sky-600 dark:text-sky-300">
