@@ -95,7 +95,7 @@ export function RoleEcosystem() {
       className="relative isolate scroll-mt-20 overflow-hidden bg-slate-50 py-20 dark:bg-signal-night sm:py-24"
       id="portals"
     >
-      {/* সূক্ষ্ম ব্যাকগ্রাউন্ড গ্রিড ও অ্যাম্বিয়েন্ট গ্লো */}
+    
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(#cbd5e1_1px,transparent_1px)] [background-size:24px_24px] opacity-35 dark:bg-[radial-gradient(#1e293b_1px,transparent_1px)] dark:opacity-40"
