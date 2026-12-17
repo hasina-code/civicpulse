@@ -461,6 +461,7 @@ export async function rejectTaskCompletion(
       );
     }
 
+    
     await transaction.issueHistory.create({
       data: {
         issueId: issue.id,
