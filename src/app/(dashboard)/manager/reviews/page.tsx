@@ -22,7 +22,6 @@ import { apiClient } from "../../../../client/lib/api-client";
 
 /* Types */
 
-
 type ReviewTask = {
   id: string;
   status: "COMPLETED";
