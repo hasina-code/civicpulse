@@ -236,7 +236,6 @@ export default function ManagerDashboardPage() {
             })}
           </section>
 
-        
           <div className="mt-8 grid gap-6 xl:grid-cols-[1.45fr_1fr]">
             <section id="department-queue" className="scroll-mt-24">
               <div className="mb-3.5 flex items-center justify-between gap-3">
