@@ -105,7 +105,6 @@ export default function NotFound() {
                 Go to Homepage
               </Link>
             </div>
-
             {/* Error Info */}
             <div className="mt-12 flex items-center gap-3 border-t border-white/10 pt-6">
               <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-rose-500/10">
