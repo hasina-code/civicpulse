@@ -59,7 +59,6 @@ export default function Error({
             </span>
           </span>
         </Link>
-
         <div className="mt-10 flex h-14 w-14 items-center justify-center rounded-2xl border border-rose-300/70 bg-rose-50 text-rose-600 dark:border-rose-400/20 dark:bg-rose-500/10 dark:text-rose-300">
           <AlertTriangle aria-hidden="true" className="h-6 w-6" />
         </div>
