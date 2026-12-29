@@ -8,7 +8,6 @@ export function ThemeToggle() {
   const isDark = resolvedTheme === "dark";
   const label = isDark ? "Switch to light mode" : "Switch to dark mode";
 
-  
   return (
     <button
       aria-label={label}
